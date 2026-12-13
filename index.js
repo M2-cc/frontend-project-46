@@ -1,5 +1,4 @@
-const genDiff = (filepath1, filepath2, formatName = 'stylish') => {
-    
-};
+import genDiff from './src/index.js';
 
 export default genDiff;
+
