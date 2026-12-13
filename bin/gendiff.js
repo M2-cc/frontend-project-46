@@ -1,0 +1,41 @@
+#!/usr/bin/env node
+
+import { parseArgs } from 'node:util';
+
+const options = {
+  help: {
+    type: 'boolean',
+    short: 'h',
+  },
+  version: {
+    type: 'boolean',
+    short: 'V',
+  },
+  format: {
+    type: 'string',
+    short: 'f',
+    default: 'stylish',
+  },
+};
+
+const { values } = parseArgs({
+  options,
+  allowPositionals: true,
+});
+
+if (values.version) {
+  console.log('1.0.0');
+  process.exit(0);
+}
+
+if (values.help) {
+  console.log(`Usage: gendiff [options] <filepath1> <filepath2>
+
+Compares two configuration files and shows a difference.
+
+Options:
+  -V, --version        output the version number
+  -f, --format [type]  output format (default: "stylish")
+  -h, --help           output usage information`);
+  process.exit(0);
+}
