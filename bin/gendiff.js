@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { parseArgs } from 'node:util';
+import genDiff from '../index.js';
 
 const options = {
   help: {
@@ -18,7 +19,7 @@ const options = {
   },
 };
 
-const { values } = parseArgs({
+const { values, positionals } = parseArgs({
   options,
   allowPositionals: true,
 });
@@ -35,7 +36,14 @@ Compares two configuration files and shows a difference.
 
 Options:
   -V, --version        output the version number
-  -f, --format [type]  output format (default: "stylish")
+  -f, --format <type>  output format
   -h, --help           display help for command`);
   process.exit(0);
 }
+
+const [filepath1, filepath2] = positionals;
+
+if (filepath1 && filepath2) {
+  console.log(genDiff(filepath1, filepath2, values.format));
+}
+
