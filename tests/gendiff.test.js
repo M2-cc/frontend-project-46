@@ -10,10 +10,11 @@ test.each([
   ['file1.json', 'file2.json'],
   ['file1.yml', 'file2.yml'],
   ['file1.json', 'file2.yml'],
-])('gendiff flat (%s, %s)', (file1, file2) => {
+])('gendiff stylish (%s, %s)', (file1, file2) => {
   const filepath1 = getFixturePath(file1);
   const filepath2 = getFixturePath(file2);
-  const expected = readFixture('expected_flat.txt');
+  const expected = readFixture('expected_stylish.txt');
 
   expect(genDiff(filepath1, filepath2)).toEqual(expected);
+  expect(genDiff(filepath1, filepath2, 'stylish')).toEqual(expected);
 });
