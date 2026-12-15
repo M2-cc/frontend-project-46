@@ -12,6 +12,8 @@ test.each([
   ['file1.json', 'file2.yml', 'stylish', 'expected_stylish.txt'],
   ['file1.json', 'file2.json', 'plain', 'expected_plain.txt'],
   ['file1.yml', 'file2.yml', 'plain', 'expected_plain.txt'],
+  ['file1.json', 'file2.json', 'json', 'expected_json.txt'],
+  ['file1.yml', 'file2.yml', 'json', 'expected_json.txt'],
 ])('gendiff (%s, %s, %s)', (file1, file2, formatName, expectedFile) => {
   const filepath1 = getFixturePath(file1);
   const filepath2 = getFixturePath(file2);

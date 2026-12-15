@@ -36,3 +36,5 @@ cd frontend-project-46
 ## О Хекслете
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/PTTIOnCKBN7kSaO2)
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/GmiCwK3FSVFqkGu2)
