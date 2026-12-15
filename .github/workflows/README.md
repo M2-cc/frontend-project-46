@@ -4,3 +4,4 @@ After completing all the steps in the project, automatic tests will become avail
 
 The hexlet-check.yml file is responsible for running these tests - do not delete this file, edit it, or rename the repository.
 [![Node.js CI](https://github.com)](https://github.com)
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/PTTIOnCKBN7kSaO2)
